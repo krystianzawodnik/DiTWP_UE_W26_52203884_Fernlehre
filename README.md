@@ -7,12 +7,12 @@ Hochschule Campus Wien
 Masterstudium Bauingenieurwesen-Baumanagement
 LVA 326.115 – Digitale Tragwerksplanung Übung
 
-Projektbeschreibung
+Projektbeschreibung:
 
 Parametrische Modellierung einer Stahlbetonkonstruktion mit Rhino und Grasshopper, FE-Berechnung und Bemessung mit SOFiSTiK sowie Datenaustausch im IFC-Format.
 
 IFC-Modelle
 
--IFC-Ausgangsmodell
+-IFC-Ausgangsmodell aus Schritt 2
 
--Bearbeitetes IFC-Modell (wird im Zuge der Übung ergänzt)
+-Bearbeitetes IFC-Modell aus Schritt 9 und 10
