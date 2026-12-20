@@ -1,7 +1,6 @@
 # DiTWP_UE_W26_Fernlehre
 Digitale Tragwerksplanung UE - WS2026/27 - Abgaberepositorium für die Fernlehre
 
-Digitale Tragwerksplanung – Übung W26
 
 Hochschule Campus Wien
 Masterstudium Bauingenieurwesen-Baumanagement
